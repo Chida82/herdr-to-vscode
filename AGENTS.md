@@ -151,10 +151,8 @@ herdr plugin log list --plugin herdr.vscode --limit 10
 
 Do not add these speculatively:
 
-- exact sidebar/panel placement or widths;
 - VS Code profile management;
-- UI automation;
-- a VS Code extension;
-- custom duplicate-window management beyond VS Code's native workspace behavior.
+- external UI automation not provided by VS Code, such as AppleScript, Accessibility, or simulated input;
+- a VS Code extension.
 
 Implement them only after an explicit requirement and keep unrelated VS Code windows unaffected.
